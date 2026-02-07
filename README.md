@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hola, soy Isabel
 
-<!--
-**isabelmarpolo9/isabelmarpolo9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Desarrolladora de Aplicaciones Multiplataforma**  
+🚀 Aprendo creando proyectos reales y mejorándolos de forma continua  
+🧩 Interesada en distintas áreas del desarrollo, sin cerrarme a una sola tecnología
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías y herramientas
+🔹 Kotlin  
+🔹 Java  
+🔹 Android Studio  
+🔹 Git & GitHub  
+🔹 Principios de arquitectura  
+🔹 Buenas prácticas de desarrollo  
+
+---
+
+## 🌱 En constante aprendizaje
+📌 Mejora de arquitectura de proyectos  
+📌 Optimización de interfaces y experiencia de usuario  
+📌 Desarrollo de aplicaciones escalables y mantenibles  
+
+---
+
+## 📫 Contacto
+✉️ **Email:** isabelmarpolo9@gmail.com
+
+---
+
+✨ Perfil en evolución, con ganas de seguir creciendo como desarrolladora
